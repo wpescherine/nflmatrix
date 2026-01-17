@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  name: MyString
+  team: MyString
+  comp: 1
+  att: 1
+  yards: 1
+
+two:
+  name: MyString
+  team: MyString
+  comp: 1
+  att: 1
+  yards: 1

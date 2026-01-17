@@ -1,0 +1,2 @@
+class Qb < ApplicationRecord
+end
